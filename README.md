@@ -2,7 +2,9 @@
 
 Thinkly is a web app where students share ideas, discuss them and keep their tasks on track.
 
+##
 ![Thinkly home page](screenshots/screenshot.png)
+##
 
 ## Features
 
